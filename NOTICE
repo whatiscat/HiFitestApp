@@ -1,0 +1,25 @@
+HiFitest
+Copyright 2026 HiFitest Authors
+
+AI 参与声明 / AI Participation Disclosure
+==========================================
+本项目在开发过程中使用了 AI（大语言模型）辅助，参与范围包括但不限于：
+代码实现、真机调试、问题定位、文档撰写。AI 生成的内容均已经过人工审查与
+验证；项目的最终质量与责任由贡献者（人类）承担。
+
+This project was developed with AI (large language model) assistance,
+covering but not limited to: code implementation, on-device debugging,
+issue diagnosis, and documentation. All AI-generated content has been
+reviewed and verified by humans; final quality and responsibility rest
+with the human contributors.
+
+第三方致谢 / Third-party Attributions
+=====================================
+UAC2 宿主核心（app/src/main/cpp/usb/usb_audio.{h,cpp}）改编自
+couchfi-player（https://github.com/edevinney/couchfi-player）；
+预编译 libusb（app/src/main/cpp/libs/arm64-v8a/libusb-1.0.a）亦取自该项目。
+相关许可条款请见其原仓库。
+
+The UAC2 host core (usb_audio.{h,cpp}) is adapted from couchfi-player
+(https://github.com/edevinney/couchfi-player); the prebuilt libusb is also
+taken from that project. See its repository for license terms.

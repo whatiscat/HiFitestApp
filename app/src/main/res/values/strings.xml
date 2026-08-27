@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">HiFitest</string>
+
+    <string name="usb_title">USB DAC 直连（UAC2）</string>
+    <string name="usb_status_idle">未连接</string>
+    <string name="usb_device_label">USB 设备</string>
+    <string name="refresh_button">刷新</string>
+    <string name="usb_sample_rate_label">采样率</string>
+    <string name="usb_bit_depth_label">位深</string>
+    <string name="force_s32_label">24-bit 装入 32-bit 容器（兼容 CX31993）</string>
+    <string name="source_label">信号源</string>
+    <string name="source_sine">1kHz 正弦波</string>
+    <string name="source_wav">WAV 文件</string>
+    <string name="choose_file">选择 WAV 文件…</string>
+    <string name="file_none">未选择文件</string>
+    <string name="position_placeholder">00:00 / 00:00</string>
+    <string name="start_button">开始播放（测试）</string>
+    <string name="stop_button">停止</string>
+    <string name="log_label">日志</string>
+</resources>
